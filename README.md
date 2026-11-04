@@ -33,7 +33,7 @@ Responsive Design
 
 # Tempo de Desenvolvimento
 
-Período de prática: aproximadamente 3 meses.
+Período de prática: aproximadamente 7 meses.
 
 Durante esse período foram realizadas atividades de:
 
